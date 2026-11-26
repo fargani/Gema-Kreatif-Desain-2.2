@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<title>Pemesanan | UD. Gema Kreatif Desain</title>
+</head>
+<body data-page="pemesanan">
+<header class="site-header" id="header"></header>
+<main class="container page">
+  <p class="eyebrow">Pemesanan</p>
+  <h1 class="h-md">Hitung pesanan Anda</h1>
+  <p class="lead">Isi detail pesanan. Estimasi harga muncul otomatis, lalu kirim ke WhatsApp.</p>
+  <div class="order">
+    <form id="orderForm" class="form-grid" onsubmit="return false">
+      <label>Produk
+        <select name="product"><option value="pintu">Pintu</option><option value="kusen">Kusen (Frame)</option></select>
+      </label>
+      <label>Jenis kayu <select name="wood"></select></label>
+      <label>Kondisi
+        <select name="cond"><option value="baru">Baru</option><option value="second">Second (diperbarui)</option></select>
+      </label>
+      <label>Jumlah <input name="qty" type="number" min="1" step="1" value="1"></label>
+      <label>Lebar (cm) <input name="width" type="number" min="10" step="any" value="90"></label>
+      <label>Tinggi (cm) <input name="height" type="number" min="10" step="any" value="210"></label>
+    </form>
+    <aside class="sum">
+      <h2>Rincian harga</h2>
+      <div id="summary" aria-live="polite"></div>
+      <button class="btn btn-y btn-block" id="waBtn" type="button">Kirim pesanan via WhatsApp</button>
+    </aside>
+  </div>
+</main>
+<footer class="foot" id="footer"></footer>
+<div id="modal-root"></div>
+<script src="script.js"></script>
+</body>
+</html>

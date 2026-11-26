@@ -1,0 +1,17 @@
+backend:
+  name: git-gateway
+  branch: main # Ganti jika branch utama Anda 'master'
+
+media_folder: "img" # Tempat menyimpan gambar yang diunggah
+public_folder: "/img"
+
+collections:
+  - name: "products"
+    label: "Produk Kayu"
+    folder: "data/products"
+    create: true
+    fields:
+      - { label: "Nama", name: "name", widget: "string" }
+      - { label: "Harga per m²", name: "price", widget: "number" }
+      - { label: "Deskripsi", name: "description", widget: "text" }
+      - { label: "Gambar", name: "image", widget: "image" }
