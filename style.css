@@ -158,9 +158,122 @@ input,select{padding:12px 14px;border:1px solid #9a9a9a;border-radius:var(--r);f
     margin-top: 10px;
 }
 
+/* ========== FEATURES: ikon + gambar ========== */
+.feat{
+  background:var(--w);
+  border:1px solid var(--line);
+  border-radius:12px;
+  overflow:hidden;
+  display:flex;
+  flex-direction:column;
+  transition:transform .25s ease, box-shadow .25s ease;
+}
+.feat:hover{
+  transform:translateY(-4px);
+  box-shadow:0 12px 28px rgba(0,0,0,.08);
+}
+
+.feat-media{
+  position:relative;
+  aspect-ratio:16/10;
+  overflow:hidden;
+  background:var(--g);
+}
+.feat-media img{
+  width:100%;height:100%;
+  object-fit:cover;
+  transition:transform .45s ease;
+  display:block;
+}
+.feat:hover .feat-media img{transform:scale(1.06)}
+
+.feat-media::after{
+  content:"";
+  position:absolute;inset:0;
+  background:linear-gradient(180deg,rgba(0,0,0,0) 45%,rgba(0,0,0,.35) 100%);
+  pointer-events:none;
+}
+
+.feat-ico{
+  position:absolute;
+  top:14px;left:14px;
+  width:46px;height:46px;
+  border-radius:12px;
+  background:var(--y);
+  color:var(--t);
+  display:grid;place-items:center;
+  box-shadow:0 6px 16px rgba(0,0,0,.18);
+  z-index:2;
+}
+.feat-ico svg{width:24px;height:24px}
+
+.feat-body{
+  padding:18px 20px 22px;
+  display:flex;
+  flex-direction:column;
+  gap:6px;
+  flex:1;
+}
+.feat h3{margin:0;font-size:1.05rem}
+.feat p{margin:0;color:var(--m);font-size:.94rem;line-height:1.55}
+
+@media (max-width:900px){
+  .feat:hover{transform:none;box-shadow:none}
+}
+
 /* Modifikasi tombol plus di Etalase */
 .card-b .btn-y {
     border-radius: 8px;
     padding: 8px 12px;
     font-size: 13px;
+}
+
+/* ===== Keranjang: tombol +/- ===== */
+.cart-item{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:12px;
+  padding:12px 15px;
+  border:1px solid var(--line);
+  border-radius:8px;
+  background:var(--g);
+}
+.ci-info{display:grid;gap:2px;min-width:0}
+.ci-info strong{font-size:.92rem}
+.ci-info small{color:var(--m);font-size:.8rem}
+.ci-controls{
+  display:flex;
+  align-items:center;
+  gap:6px;
+  flex-wrap:wrap;
+  justify-content:flex-end;
+  flex:none;
+}
+.qty-btn{
+  width:26px;height:26px;
+  border-radius:50%;
+  border:1px solid var(--line);
+  background:var(--w);
+  cursor:pointer;
+  font-weight:700;
+  font-size:15px;
+  line-height:1;
+  display:grid;place-items:center;
+  padding:0;
+  transition:background .15s,border-color .15s,color .15s;
+}
+.qty-btn:hover{background:var(--b);border-color:var(--b);color:#fff}
+.qty-btn:active{transform:scale(.94)}
+.qty-val{min-width:20px;text-align:center;font-weight:700;font-size:.9rem}
+.ci-subtotal{min-width:80px;text-align:right;font-weight:600;font-size:.88rem}
+.ci-remove{
+  background:none;border:none;color:#c00;cursor:pointer;
+  padding:4px;display:grid;place-items:center;border-radius:4px;
+}
+.ci-remove:hover{background:#fde8e8;color:#e53e3e}
+
+@media(max-width:480px){
+  .ci-controls{gap:4px}
+  .ci-subtotal{min-width:64px;font-size:.82rem}
 }
