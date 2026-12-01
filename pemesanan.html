@@ -17,21 +17,39 @@
   <p class="lead">Isi detail pesanan. Estimasi harga muncul otomatis, lalu kirim ke WhatsApp.</p>
   <div class="order">
     <form id="orderForm" class="form-grid" onsubmit="return false">
+      <label>Nama Pemesan
+        <input name="custName" type="text" autocomplete="name" placeholder="Nama lengkap">
+      </label>
+      <label>No. HP / WhatsApp
+        <input name="custPhone" type="tel" autocomplete="tel" placeholder="08xxxxxxxxxx">
+      </label>
       <label>Produk
-        <select name="product"><option value="pintu">Pintu</option><option value="kusen">Kusen (Frame)</option></select>
+        <select name="product">
+          <option value="pintu">Pintu</option>
+          <option value="kusen">Kusen (Frame)</option>
+        </select>
       </label>
       <label>Jenis kayu <select name="wood"></select></label>
       <label>Kondisi
-        <select name="cond"><option value="baru">Baru</option><option value="second">Second (diperbarui)</option></select>
+        <select name="cond">
+          <option value="baru">Baru</option>
+          <option value="second">Second (diperbarui)</option>
+        </select>
       </label>
       <label>Jumlah <input name="qty" type="number" min="1" step="1" value="1"></label>
       <label>Lebar (cm) <input name="width" type="number" min="10" step="any" value="90"></label>
       <label>Tinggi (cm) <input name="height" type="number" min="10" step="any" value="210"></label>
+      <label>Jarak Pengiriman
+        <select name="ship">
+          <option value="dekat">Dekat (dalam kota)</option>
+          <option value="jauh">Jauh (luar kota)</option>
+        </select>
+      </label>
     </form>
     <aside class="sum">
       <h2>Rincian harga</h2>
       <div id="summary" aria-live="polite"></div>
-      <button class="btn btn-y btn-block" id="waBtn" type="button">Kirim pesanan via WhatsApp</button>
+      <button class="btn btn-y btn-block" id="waBtn" type="button" disabled>Kirim pesanan via WhatsApp</button>
     </aside>
   </div>
 </main>
