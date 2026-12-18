@@ -3,22 +3,88 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Etalase kayu Jati, Mahoni, Meranti, dan Kamper untuk pintu dan kusen oleh Ud. Gemma Kreatif Interior Design.">
+<link rel="canonical" href="https://gemmakreatif.id/etalase.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Etalase Kayu | Ud. Gemma Kreatif Interior Design">
+<meta property="og:description" content="Etalase kayu Jati, Mahoni, Meranti, dan Kamper untuk pintu dan kusen.">
+<meta property="og:url" content="https://gemmakreatif.id/etalase.html">
+<meta name="twitter:card" content="summary">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
-<title>Etalase Kayu | UD. Gema Kreatif Desain</title>
+<link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+<title>Etalase Kayu | Ud. Gemma Kreatif Interior Design</title>
 </head>
 <body data-page="etalase">
+
+<a class="skip-link" href="#main">Lewati ke konten utama</a>
+
 <header class="site-header" id="header"></header>
-<main class="container page">
+
+<main class="container page" id="main" tabindex="-1">
+
+  <nav class="crumb" aria-label="Breadcrumb">
+    <a href="index.html">Beranda</a>
+    <span aria-hidden="true">/</span>
+    <span aria-current="page">Etalase Kayu</span>
+  </nav>
+
   <p class="eyebrow">Etalase</p>
-  <h1 class="h-md">Etalase kayu</h1>
-  <p class="lead">Empat jenis kayu suntuk pintu dan kusen. Harga di bawah adalah harga per meter persegi untuk kondisi baru &mdash; pilih kayu, lalu hitung pesanan Anda.</p>
-  <div class="grid" id="grid"></div>
+  <h1 class="h-md" data-field="etalase-title" data-label="Judul Etalase">Etalase kayu</h1>
+  <p class="lead" data-field="etalase-lead" data-type="textarea" data-label="Deskripsi Etalase">Empat jenis kayu untuk pintu dan kusen. Harga di bawah adalah harga per meter persegi untuk kondisi baru &mdash; pilih kayu untuk melihat detail dan menghitung pesanan Anda.</p>
+
+  <!-- ===== GRID 4 PRODUK (mengarah ke halaman produk masing-masing) ===== -->
+  <section class="grid" id="grid" aria-live="polite"></section>
+
+  <!-- ===== BARIS INFORMASI ===== -->
+  <section class="info-rows" aria-label="Informasi produk">
+    <details class="info-row">
+      <summary>
+        <span>Rincian Produk</span>
+        <span class="chev" aria-hidden="true"></span>
+      </summary>
+      <div class="info-body">
+        <p>Kayu pilihan untuk pintu dan kusen, dikerjakan sesuai ukuran. Harga merupakan estimasi per meter persegi untuk kondisi baru; kondisi <em>second</em> dihitung 75% dari harga baru.</p>
+        <p>Jenis kayu yang tersedia: Jati, Mahoni, Meranti, dan Kamper.</p>
+      </div>
+    </details>
+
+    <details class="info-row">
+      <summary>
+        <span>Ukuran &amp; Perhitungan</span>
+        <span class="chev" aria-hidden="true"></span>
+      </summary>
+      <div class="info-body">
+        <p>Luas dihitung dari <strong>lebar × tinggi (cm) ÷ 10.000</strong> (m²). Total = luas × harga kayu × faktor produk × faktor kondisi × jumlah + ongkir.</p>
+      </div>
+    </details>
+
+    <details class="info-row">
+      <summary>
+        <span>Pengiriman &amp; Pembayaran</span>
+        <span class="chev" aria-hidden="true"></span>
+      </summary>
+      <div class="info-body">
+        <p>Pengiriman tersedia untuk Jabodetabek dan sekitarnya. Instruksi pembayaran dikirim melalui WhatsApp setelah pesanan dikonfirmasi.</p>
+      </div>
+    </details>
+  </section>
+
+  <div id="greview-root" aria-live="polite"></div>
+
+  <noscript>
+    <p class="alert-box" role="alert">JavaScript nonaktif. Aktifkan JavaScript untuk melihat daftar produk dan menghitung pesanan.</p>
+  </noscript>
 </main>
+
 <footer class="foot" id="footer"></footer>
 <div id="modal-root"></div>
+<div id="live-region" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+<div id="toast" class="toast" aria-hidden="true"></div>
+
 <script src="script.js"></script>
+<script src="cms-editor.js" data-cms-origin="http://localhost"></script>
 </body>
 </html>
